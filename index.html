@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pemilihan OSIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pemilihan Ketua OSIS</h1>
+
+<div class="menu">
+  <button onclick="tampil('putra')">Kandidat Siswa</button>
+  <button onclick="tampil('putri')">Kandidat Siswi</button>
+</div>
+
+<!-- PUTRA -->
+<div id="putra" class="grid">
+  <div class="kandidat">
+    <div class="foto putra1"></div>
+    <h2>Siswa 1</h2>
+    <button onclick="pilihPutra(1)">Pilih</button>
+  </div>
+  <div class="kandidat">
+    <div class="foto putra2"></div>
+    <h2>Siswa 2</h2>
+    <button onclick="pilihPutra(2)">Pilih</button>
+  </div>
+  <div class="kandidat">
+    <div class="foto putra3"></div>
+    <h2>Siswa 3</h2>
+    <button onclick="pilihPutra(3)">Pilih</button>
+  </div>
+</div>
+
+<!-- PUTRI -->
+<div id="putri" class="grid hidden">
+  <div class="kandidat">
+    <div class="foto putri1"></div>
+    <h2>Siswi 1</h2>
+    <button onclick="pilihPutri(1)">Pilih</button>
+  </div>
+  <div class="kandidat">
+    <div class="foto putri2"></div>
+    <h2>Siswi 2</h2>
+    <button onclick="pilihPutri(2)">Pilih</button>
+  </div>
+  <div class="kandidat">
+    <div class="foto putri3"></div>
+    <h2>Siswi 3</h2>
+    <button onclick="pilihPutri(3)">Pilih</button>
+  </div>
+</div>
+
+<h3 id="hasilPutra"></h3>
+<h3 id="hasilPutri"></h3>
+
+<script src="script.js"></script>
+</body>
+</html>
